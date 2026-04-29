@@ -1,0 +1,125 @@
+// SimpleWidget Design Tokens (SCSS)
+// Generated from tokens.json
+
+// Colors
+$sw-default: #f0f0f0;
+$sw-primary: #2d5af1;
+$sw-success: #52b35e;
+$sw-warning: #fcc202;
+$sw-danger: #ff0200;
+$sw-info: #909399;
+
+// Light colors
+$sw-light-default: #f9f9f9;
+$sw-light-primary: #e8edfd;
+$sw-light-success: #e8f5e6;
+$sw-light-warning: #fef9e0;
+$sw-light-danger: #ffe8e8;
+$sw-light-info: #e8e8ef;
+
+// Text colors
+$sw-text-default: #333333;
+$sw-text-primary: #ffffff;
+$sw-text-success: #333333;
+$sw-text-warning: #333333;
+$sw-text-danger: #333333;
+$sw-text-info: #333333;
+
+// Light text colors
+$sw-text-light-default: #333333;
+$sw-text-light-primary: #2d5af1;
+$sw-text-light-success: #52b35e;
+$sw-text-light-warning: #fcc202;
+$sw-text-light-danger: #ff0200;
+$sw-text-light-info: #fcc202;
+
+// Hover colors
+$sw-hover-default: #e0e0e0;
+$sw-hover-primary: #5d80f1;
+$sw-hover-success: #72c773;
+$sw-hover-warning: #fdd035;
+$sw-hover-danger: #ff3333;
+$sw-hover-info: #a3a3ad;
+
+// Active colors
+$sw-active-default: #d0d0d0;
+$sw-active-primary: #2846c9;
+$sw-active-success: #429a4a;
+$sw-active-warning: #e3b202;
+$sw-active-danger: #e00200;
+$sw-active-info: #7878a1;
+
+// Sizes
+$sw-size-large: 40px;
+$sw-size-middle: 35px;
+$sw-size-small: 30px;
+$sw-size-mini: 25px;
+
+// Border radius
+$sw-border-radius: 2px;
+
+// Font sizes
+$sw-font-size-large: 16px;
+$sw-font-size-middle: 14px;
+$sw-font-size-small: 12px;
+$sw-font-size-mini: 12px;
+
+// Color types list (for loops)
+$sw-color-types: (
+  'default': (
+    default: $sw-default,
+    light: $sw-light-default,
+    text: $sw-text-default,
+    text-light: $sw-text-light-default,
+    hover: $sw-hover-default,
+    active: $sw-active-default
+  ),
+  'primary': (
+    default: $sw-primary,
+    light: $sw-light-primary,
+    text: $sw-text-primary,
+    text-light: $sw-text-light-primary,
+    hover: $sw-hover-primary,
+    active: $sw-active-primary
+  ),
+  'success': (
+    default: $sw-success,
+    light: $sw-light-success,
+    text: $sw-text-success,
+    text-light: $sw-text-light-success,
+    hover: $sw-hover-success,
+    active: $sw-active-success
+  ),
+  'warning': (
+    default: $sw-warning,
+    light: $sw-light-warning,
+    text: $sw-text-warning,
+    text-light: $sw-text-light-warning,
+    hover: $sw-hover-warning,
+    active: $sw-active-warning
+  ),
+  'danger': (
+    default: $sw-danger,
+    light: $sw-light-danger,
+    text: $sw-text-danger,
+    text-light: $sw-text-light-danger,
+    hover: $sw-hover-danger,
+    active: $sw-active-danger
+  ),
+  'info': (
+    default: $sw-info,
+    light: $sw-light-info,
+    text: $sw-text-info,
+    text-light: $sw-text-light-info,
+    hover: $sw-hover-info,
+    active: $sw-active-info
+  )
+);
+
+// Size types list
+$sw-size-types: (
+  'large': $sw-size-large,
+  'middle': $sw-size-middle,
+  'small': $sw-size-small,
+  'mini': $sw-size-mini
+);
