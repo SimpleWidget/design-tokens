@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    name: Validate design tokens
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      # The generated token files must be in sync with tokens.json.
+      - name: Check the generated files are up to date
+        run: npm run check
+
+      # tokens.json must be well formed, and no framework theme may derive a
+      # colour from a base colour instead of consuming the token values.
+      #
+      # The framework themes live in sibling repositories, so they are not
+      # present in this checkout — the validator skips them and only the
+      # token-level checks run here. The cross-repository check runs in each
+      # framework package's own CI.
+      - name: Validate the token pipeline
+        run: npm run validate
