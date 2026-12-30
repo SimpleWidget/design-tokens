@@ -1,7 +1,6 @@
 // SimpleWidget Design Tokens (SCSS)
-// Generated from tokens.json
+// Generated from design-tokens/tokens.json by scripts/build-tokens.mjs — DO NOT EDIT BY HAND.
 
-// Colors
 $sw-default: #f0f0f0;
 $sw-primary: #2d5af1;
 $sw-success: #52b35e;
@@ -9,7 +8,6 @@ $sw-warning: #fcc202;
 $sw-danger: #ff0200;
 $sw-info: #909399;
 
-// Light colors
 $sw-light-default: #f9f9f9;
 $sw-light-primary: #e8edfd;
 $sw-light-success: #e8f5e6;
@@ -17,7 +15,6 @@ $sw-light-warning: #fef9e0;
 $sw-light-danger: #ffe8e8;
 $sw-light-info: #e8e8ef;
 
-// Text colors
 $sw-text-default: #333333;
 $sw-text-primary: #ffffff;
 $sw-text-success: #333333;
@@ -25,15 +22,13 @@ $sw-text-warning: #333333;
 $sw-text-danger: #333333;
 $sw-text-info: #333333;
 
-// Light text colors
 $sw-text-light-default: #333333;
 $sw-text-light-primary: #2d5af1;
 $sw-text-light-success: #52b35e;
 $sw-text-light-warning: #fcc202;
 $sw-text-light-danger: #ff0200;
-$sw-text-light-info: #fcc202;
+$sw-text-light-info: #909399;
 
-// Hover colors
 $sw-hover-default: #e0e0e0;
 $sw-hover-primary: #5d80f1;
 $sw-hover-success: #72c773;
@@ -41,7 +36,6 @@ $sw-hover-warning: #fdd035;
 $sw-hover-danger: #ff3333;
 $sw-hover-info: #a3a3ad;
 
-// Active colors
 $sw-active-default: #d0d0d0;
 $sw-active-primary: #2846c9;
 $sw-active-success: #429a4a;
@@ -49,19 +43,16 @@ $sw-active-warning: #e3b202;
 $sw-active-danger: #e00200;
 $sw-active-info: #7878a1;
 
-// Sizes
 $sw-size-large: 40px;
 $sw-size-middle: 35px;
 $sw-size-small: 30px;
 $sw-size-mini: 25px;
 
-// Border radius
 $sw-border-radius: 2px;
 
-// Font sizes
-$sw-font-size-large: 16px;
+$sw-font-size-large: 15px;
 $sw-font-size-middle: 14px;
-$sw-font-size-small: 12px;
+$sw-font-size-small: 13px;
 $sw-font-size-mini: 12px;
 
 // Color types list (for loops)

@@ -1,3 +1,7 @@
+/*
+ * Generated from design-tokens/tokens.json by scripts/build-tokens.mjs — DO NOT EDIT BY HAND.
+ */
+
 export const colors = {
   default: '#f0f0f0',
   primary: '#2d5af1',
@@ -26,7 +30,7 @@ export const colors = {
       success: '#52b35e',
       warning: '#fcc202',
       danger: '#ff0200',
-      info: '#fcc202',
+      info: '#909399',
     },
   },
   hover: {
@@ -57,9 +61,9 @@ export const sizes = {
 export const borderRadius = '2px';
 
 export const fontSizes = {
-  large: '16px',
+  large: '15px',
   middle: '14px',
-  small: '12px',
+  small: '13px',
   mini: '12px',
 } as const;
 

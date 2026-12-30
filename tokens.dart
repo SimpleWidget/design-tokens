@@ -1,3 +1,6 @@
+// SimpleWidget Design Tokens (Dart)
+// Generated from design-tokens/tokens.json by scripts/build-tokens.mjs — DO NOT EDIT BY HAND.
+
 import 'package:flutter/material.dart';
 
 class SimpleWidgetTokens {
@@ -31,7 +34,7 @@ class SimpleWidgetTokens {
   static const Color textLightSuccess = Color(0xFF52B35E);
   static const Color textLightWarning = Color(0xFFFCC202);
   static const Color textLightDanger = Color(0xFFFF0200);
-  static const Color textLightInfo = Color(0xFFFCC202);
+  static const Color textLightInfo = Color(0xFF909399);
 
   // Hover colors
   static const Color hoverDefault = Color(0xFFE0E0E0);
@@ -50,19 +53,19 @@ class SimpleWidgetTokens {
   static const Color activeInfo = Color(0xFF7878A1);
 
   // Sizes
-  static const double sizeLarge = 40.0;
-  static const double sizeMiddle = 35.0;
-  static const double sizeSmall = 30.0;
-  static const double sizeMini = 25.0;
+  static const double sizeLarge = 40;
+  static const double sizeMiddle = 35;
+  static const double sizeSmall = 30;
+  static const double sizeMini = 25;
 
   // Border radius
-  static const double borderRadius = 2.0;
+  static const double borderRadius = 2;
 
   // Font sizes
-  static const double fontSizeLarge = 16.0;
-  static const double fontSizeMiddle = 14.0;
-  static const double fontSizeSmall = 12.0;
-  static const double fontSizeMini = 12.0;
+  static const double fontSizeLarge = 15;
+  static const double fontSizeMiddle = 14;
+  static const double fontSizeSmall = 13;
+  static const double fontSizeMini = 12;
 
   static Color getColorByType(String type) {
     switch (type) {
@@ -98,7 +101,8 @@ class SimpleWidgetTokens {
     }
   }
 
-  static Color getSizeByName(String name) {
+  /// Returns the control height for a size name.
+  static double getSizeByName(String name) {
     switch (name) {
       case 'large':
         return sizeLarge;
@@ -108,6 +112,20 @@ class SimpleWidgetTokens {
         return sizeMini;
       default:
         return sizeMiddle;
+    }
+  }
+
+  /// Returns the font size for a size name.
+  static double getFontSizeByName(String name) {
+    switch (name) {
+      case 'large':
+        return fontSizeLarge;
+      case 'small':
+        return fontSizeSmall;
+      case 'mini':
+        return fontSizeMini;
+      default:
+        return fontSizeMiddle;
     }
   }
 }
