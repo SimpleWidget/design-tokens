@@ -131,6 +131,7 @@ for (const { label, dir } of THEMES) {
   }
 
   const src = readFileSync(varColor, 'utf8');
+  let clean = true;
 
   // lightening/darkening a colour produces a value that is not in the token
   // set, so any derivation is a source of drift. This catches the legacy
@@ -140,6 +141,7 @@ for (const { label, dir } of THEMES) {
     ...src.matchAll(/color\.(?:adjust|scale)\(\s*\$[a-zA-Z]+[^)]*\)/g),
   ];
   if (derivations.length) {
+    clean = false;
     warn(
       `${label}: common/var-color.scss derives ${derivations.length} colour(s) from a base colour — ` +
         'these do not match tokens.json (phase 2 replaces them with token values)',
@@ -150,7 +152,12 @@ for (const { label, dir } of THEMES) {
   const hexes = [...src.matchAll(/#[0-9a-fA-F]{3,8}\b/g)].map((m) => normaliseHex(m[0]));
   const foreign = [...new Set(hexes.filter((h) => !tokenValues.has(h)))];
   if (foreign.length) {
+    clean = false;
     warn(`${label}: common/var-color.scss contains ${foreign.length} hex value(s) outside the token set: ${foreign.join(', ')}`);
+  }
+
+  if (clean) {
+    console.log(`  ok     ${label} consumes the token values`);
   }
 }
 
